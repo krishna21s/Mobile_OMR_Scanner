@@ -1,0 +1,52 @@
+[0] List Paragraph: INTRODUCTION
+[1] Normal: Blood types were discovered by Austrian Karl Landsteiner in 1901. ABO blood group system and the Rh 
+[2] Normal: 1.1 OVERVIEW OF THE PROJECT:
+[3] Normal: Three samples of blood are taken on a slide, each mixed with reagent anti-A, anti-B, anti-D respecti
+[5] Normal: 1.2 PROBLEM STATEMENT
+[6] Normal: 1.3 OBJECTIVES OF THE PROJECT
+[7] Normal: 1.4 SCOPE OF THE PROJECT
+[9] List Paragraph: REQUIREMENT ANALYSIS
+[11] Normal: 2.1 REVIEW OF THE RELATED WORK/ EXISTING SYSTEM (INCLUDE LIMITATIONS)
+[12] Normal: 2.2 PROPOSED SYSTEM
+[13] Normal: 2.3 FUNCTIONAL AND NON-FUNCTIONAL REQUIREMENTS
+[14] Normal: 2.4 HARDWARE AND SOFTWARE REQUIREMENTS
+[16] List Paragraph: SYSTEM ANALYSIS AND DESIGN
+[18] List Paragraph: SYSTEM OVERVIEW
+[19] List Paragraph: FEASIBILITY STUDY
+[20] List Paragraph: SYSTEM ARCHITECTURE
+[21] List Paragraph: DATA FLOW DIAGRAM (DFD)
+[22] List Paragraph: DATABASE DESIGN (IF APPLICABLE)
+[26] List Paragraph: METHODOLOGY
+[27] Normal: (varies based on domain)
+[28] Normal: Neural Networks: Dataset, preprocessing, model architecture, training/testing
+[29] Normal: Backend Programming: API design, server architecture, database integration
+[30] Normal: Cyber Security: security mechanisms, encryption methods, authentication
+[31] Normal: Cloud Computing: cloud architecture, service models, deployment models
+[70] List Paragraph: IMPLEMENTATION
+[72] List Paragraph: MODULES DESCRIPTION
+[73] List Paragraph: TOOLS AND TECHNOLOGIES USED
+[74] List Paragraph: IMPLEMENTATION
+[115] List Paragraph: RESULTS & DISCUSSION
+[117] List Paragraph: PERFORMANCE METRICS
+[118] List Paragraph: RESULTS AND DISCUSSION
+[146] List Paragraph: SUSTAINABILITY GOALS
+[148] List Paragraph: INTRODUCTION TO SUSTAINABLE DEVELOPMENT GOALS (SDGS)
+[149] List Paragraph: (ADD DESCRIPTION ABOUT 17 SDG GOALS)
+[150] List Paragraph: SDGS RELATED TO THE PROJECT
+[151] List Paragraph: SUSTAINABILITY MATRIX
+[152] List Paragraph: Sustainability Matrix (Triple Bottom Line Analysis)
+[167] List Paragraph: CONCLUSION AND FUTURE ENHANCEMENTS
+[213] List Paragraph: REFERENCES
+[214] Normal: (in sorting order)
+[215] List Paragraph: C. Yang, R. Duraiswami, N.A. Gumerov, and L. Davis. “Improved fast Gauss transform and efficient ker
+[216] List Paragraph: Cheesemen, P. and J. Stutz, “Bayesian classification: Theory and Results”, In U.M. Fayyad, G. Piatet
+[217] List Paragraph: Grzymala-Busse J .W., “On the Unknown Attribute Values in Learning from Examples,” in Proceedings of
+[218] List Paragraph: Han J. and M. Kamber, “Data Mining: Concepts and Techniques”, Morgan Kaufmann, San Francisco, 2001.
+[219] List Paragraph: James H. Andrews, Tim Menzies and Felix C.H. Li, “Genetic Algorithms for Randomized Unit Testing”, I
+[220] List Paragraph: M.A. Smith and T. Kanade. “Video skimming for quick browsing based on audio and image characterizati
+[221] List Paragraph: X. Bai. “Interactive systems for high quality image/video segmentation and matting”, Ph.D. thesis, G
+[222] List Paragraph: X. Zhao and K. Lin and Y. Fu and Y. Hu and Y. Liu and T.S. Huang. “Text from corners: A novel approa
+[223] List Paragraph: Website details, if any. Example: www.Abc.org/xyz/anyfile
+[232] Normal: 10.PLAGIARISM CHECK REPORT
+[259] Normal: 11. APPENDIX
+[260] Normal: (sample source code, screenshots, user manual)

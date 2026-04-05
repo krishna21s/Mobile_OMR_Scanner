@@ -1,0 +1,50 @@
+[70] List Paragraph: IMPLEMENTATION
+[71] Normal: 
+[72] List Paragraph:  MODULES DESCRIPTION
+[73] List Paragraph:  TOOLS AND TECHNOLOGIES USED
+[74] List Paragraph:  IMPLEMENTATION
+[75] Normal: MODULES DESCRIPTION
+[76] Normal: The OMR Sheet Evaluation System consists of four primary modules built as a pipeline to process answer sheets:
+[77] Normal: 1. Image Warping & Alignment:
+This module uses Laplacian Variance to check image sharpness, scales up images if necessary using Lanczos Interpolation, and then crops the document to remove background elements via Adaptive Thresholding and Morphological Operations. It then identifies four corner markers using CLAHE and Otsu's Thresholding to compute a Perspective Transform, resulting in a perfectly straight, aligned document image.
+[78] Normal: 2. Roll Number Detection:
+The roll number section is located via adaptive thresholding and contour detection. The region is cropped, and a 10x10 grid of bubbles is extracted using combined thresholding and contour analysis. The darkness of each bubble is sampled using circular masks, and an Adaptive Dual-Threshold method determines the filled bubble for each of the 10 digit columns.
+[79] Normal: 3. Section 1 MCQ Detection:
+This module processes three sections (Physics, Chemistry, Maths) comprising 70 questions. Canny edge detection pinpoints the blocks, and bubble positions are calibrated either automatically using the Hough Circle Transform or manually based on geometric limits. Circular sampling computes fill values, and statistical outlier detection determines the chosen answer or handles multiple/blank answers.
+[80] Normal: 4. Section 2 Numerical Detection:
+Handling 15 numerical questions (5 per subject) involves horizontal bar detection to find vertical blocks and the Hough Line Transform to deskew them. Digit boxes are detected via contour analysis filtering for specific aspect ratios and circularity limits. Anchor-based geometry computes the surrounding bubble positions, taking circular samples for digits and elliptical samples for minus signs. Filled bubbles are detected robustly via Median Absolute Deviation (MAD), converting combinations of marks into positive or negative numbers.
+[81] Normal: TOOLS AND TECHNOLOGIES USED
+[82] Normal: The system leverages the following technologies:
+[83] Normal: - Python 3.x: Provides a versatile and highly efficient language suited for image processing algorithms.
+[84] Normal: - OpenCV: Serves as the core computer vision library for pattern recognition, shape detection, thresholding, and perspective transformations.
+[85] Normal: - NumPy: Facilitates exceptionally fast grid calculations on images represented as numerical arrays.
+[86] Normal: - FastAPI & Uvicorn: Facilitates the creation of a modern, fast RESTful API endpoint, enabling simple photo upload and instant result delivery.
+[87] Normal: IMPLEMENTATION WORKFLOW
+[88] Normal: The technical implementation connects these modules sequentially into a FastAPI backend server. The client submits a scanned image payload through a POST request. Main.py orchestrates the processing pipeline: it initiates the warping process to correct scanning distortions. The pristine warped image is independently fed into the Roll Number Detector, Section 1 MCQ Detector, and Section 2 Numerical Detector. Their extracted outputs are concatenated and JSON-serialized inside the main orchestrator, which instantly formulates an error-handled HTTP response validating exactly what is contained within the uploaded OMR sheet.
+[89] Normal: 
+[90] Normal: 
+[91] Normal: 
+[92] Normal: 
+[93] Normal: 
+[94] Normal: 
+[95] Normal: 
+[96] Normal: 
+[97] Normal: 
+[98] Normal: 
+[99] Normal: 
+[100] Normal: 
+[101] Normal: 
+[102] Normal: 
+[103] Normal: 
+[104] Normal: 
+[105] Normal: 
+[106] Normal: 
+[107] Normal: 
+[108] Normal: 
+[109] Normal: 
+[110] Normal: 
+[111] Normal: 
+[112] Normal: 
+[113] Normal: 
+[114] Normal: 
+[115] Normal: 
